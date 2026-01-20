@@ -1,0 +1,611 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Screen1",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image3",
+            "Width": 1280,
+            "Height": 818,
+            "RelativeFilename": "HMIConcept.png"
+          },
+          {
+            "Type": "Slider",
+            "Name": "targetCoolantSlider",
+            "X": 391,
+            "Y": 486,
+            "Width": 332,
+            "Height": 32,
+            "IsHorizontalSlider": true,
+            "BackgroundUnselected": "__generated\\alternate_theme_images_widgets_slider_horizontal_thick_track_medium.png",
+            "BackgroundSelected": "__generated\\alternate_theme_images_widgets_slider_horizontal_thick_filler_medium.png",
+            "Indicator": "__generated\\alternate_theme_images_widgets_slider_horizontal_thick_round_dark.png",
+            "BackgroundX": 16,
+            "BackgroundY": 11,
+            "IndicatorMax": 300,
+            "ValueMax": 100,
+            "ValueMin": 50,
+            "InitValue": 50
+          },
+          {
+            "Type": "Slider",
+            "Name": "steeringSetpointSlider",
+            "X": 391,
+            "Y": 108,
+            "Width": 332,
+            "Height": 32,
+            "IsHorizontalSlider": true,
+            "BackgroundUnselected": "__generated\\alternate_theme_images_widgets_slider_horizontal_thick_track_medium.png",
+            "BackgroundSelected": "__generated\\alternate_theme_images_widgets_slider_horizontal_thick_filler_medium.png",
+            "Indicator": "__generated\\alternate_theme_images_widgets_slider_horizontal_thick_round_dark.png",
+            "BackgroundX": 16,
+            "BackgroundY": 11,
+            "IndicatorMax": 300,
+            "ValueMax": 2500,
+            "ValueMin": 1000,
+            "InitValue": 1000
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "auxToggle",
+            "X": 450,
+            "Y": 600,
+            "Width": 217,
+            "Height": 121,
+            "Pressed": "auxOn.png",
+            "Released": "auxOff.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "dcdcToggle",
+            "X": 201,
+            "Y": 612,
+            "Width": 170,
+            "Height": 60,
+            "Pressed": "__generated\\alternate_theme_images_widgets_togglebutton_large_round_text_on_dark.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_large_round_text_off_normal.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "heaterToggle",
+            "X": 201,
+            "Y": 472,
+            "Width": 170,
+            "Height": 60,
+            "Pressed": "__generated\\alternate_theme_images_widgets_togglebutton_large_round_text_on_dark.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_large_round_text_off_normal.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "airCompToggle",
+            "X": 201,
+            "Y": 242,
+            "Width": 170,
+            "Height": 60,
+            "Pressed": "__generated\\alternate_theme_images_widgets_togglebutton_large_round_text_on_dark.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_large_round_text_off_normal.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "steeringToggle",
+            "X": 201,
+            "Y": 94,
+            "Width": 170,
+            "Height": 60,
+            "Pressed": "__generated\\alternate_theme_images_widgets_togglebutton_large_round_text_on_dark.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_large_round_text_off_normal.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "lowSidePressure",
+            "X": 807,
+            "Y": 254,
+            "Width": 371,
+            "Height": 25,
+            "TextId": "__SingleUse_DS8D",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "flowRate",
+            "X": 807,
+            "Y": 182,
+            "Width": 345,
+            "Height": 24,
+            "TextId": "flowRate",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "steeringInfo",
+            "X": 807,
+            "Y": 130,
+            "Width": 371,
+            "Height": 36,
+            "TextId": "__SingleUse_3FJH",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "dcdcStatus",
+            "X": 24,
+            "Y": 624,
+            "Width": 88,
+            "Height": 36,
+            "TextId": "__SingleUse_ALPD",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "currTemp",
+            "X": 388,
+            "Y": 543,
+            "Width": 381,
+            "Height": 34,
+            "TextId": "__SingleUse_LUJ8",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "heaterStatus",
+            "X": 24,
+            "Y": 484,
+            "Width": 119,
+            "Height": 36,
+            "TextId": "__SingleUse_DRFQ",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "airCompStatus",
+            "X": 24,
+            "Y": 236,
+            "Width": 154,
+            "Height": 72,
+            "TextId": "__SingleUse_AZZC",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "steeringStatus",
+            "X": 24,
+            "Y": 104,
+            "Width": 156,
+            "Height": 36,
+            "TextId": "steeringStat",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "airCompMin",
+            "X": 442,
+            "Y": 290,
+            "Width": 210,
+            "Height": 36,
+            "TextId": "__SingleUse_IFAK",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "airCompMax",
+            "X": 442,
+            "Y": 354,
+            "Width": 210,
+            "Height": 37,
+            "TextId": "__SingleUse_BABH",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "steeringSetpoint",
+            "X": 400,
+            "Y": 158,
+            "Width": 369,
+            "Height": 48,
+            "TextId": "ssp",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "highSidePressure",
+            "X": 807,
+            "Y": 218,
+            "Width": 371,
+            "Height": 24,
+            "TextId": "__SingleUse_FOTP",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hvhInfo",
+            "X": 807,
+            "Y": 484,
+            "Width": 154,
+            "Height": 36,
+            "TextId": "__SingleUse_QN0H",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hvhStatus",
+            "X": 807,
+            "Y": 535,
+            "Width": 371,
+            "Height": 30,
+            "TextId": "__SingleUse_FV69",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hvhCoolantTemp",
+            "X": 807,
+            "Y": 574,
+            "Width": 371,
+            "Height": 27,
+            "TextId": "__SingleUse_C93N",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hvhActualPower",
+            "X": 807,
+            "Y": 614,
+            "Width": 371,
+            "Height": 32,
+            "TextId": "__SingleUse_1SSZ",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "rearBrakePressure",
+            "X": 807,
+            "Y": 356,
+            "Width": 371,
+            "Height": 30,
+            "TextId": "__SingleUse_AAN2",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "airCompTractVolt",
+            "X": 807,
+            "Y": 395,
+            "Width": 371,
+            "Height": 27,
+            "TextId": "__SingleUse_SIFT",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "airCompPower",
+            "X": 807,
+            "Y": 435,
+            "Width": 371,
+            "Height": 25,
+            "TextId": "__SingleUse_4I75",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "hysterisis",
+            "X": 458,
+            "Y": 236,
+            "Width": 194,
+            "Height": 36,
+            "TextId": "__SingleUse_GZWT",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "Button",
+            "Name": "decreaseHysterisis",
+            "X": 692,
+            "Y": 359,
+            "Width": 31,
+            "Height": 31,
+            "Pressed": "downPressed.png",
+            "Released": "down.png"
+          },
+          {
+            "Type": "Button",
+            "Name": "increaseHysterisis",
+            "X": 692,
+            "Y": 293,
+            "Width": 31,
+            "Height": 31,
+            "Pressed": "upTransparentPressed.png",
+            "Released": "upTransparent.png"
+          },
+          {
+            "Type": "RadioButton",
+            "Name": "hysterisisMinValueSet",
+            "X": 391,
+            "Y": 290,
+            "Width": 36,
+            "Height": 36,
+            "Selected": true,
+            "FileNameSelected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_medium_rounded_on_dark.png",
+            "FileNameSelectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_medium_rounded_on_pressed.png",
+            "FileNameUnselected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_medium_rounded_off.png",
+            "FileNameUnselectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_medium_rounded_off_pressed.png",
+            "RadioButtonGroup": "radioButtonGroup1",
+            "Preset": "alternate_theme\\presets\\radiobutton\\radio\\medium_dark_rounded.json"
+          },
+          {
+            "Type": "RadioButton",
+            "Name": "hysterisisMaxValueSet",
+            "X": 391,
+            "Y": 354,
+            "Width": 36,
+            "Height": 36,
+            "FileNameSelected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_medium_rounded_on_dark.png",
+            "FileNameSelectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_medium_rounded_on_pressed.png",
+            "FileNameUnselected": "__generated\\alternate_theme_images_widgets_radiobutton_radio_medium_rounded_off.png",
+            "FileNameUnselectedPressed": "__generated\\alternate_theme_images_widgets_radiobutton_radio_medium_rounded_off_pressed.png",
+            "RadioButtonGroup": "radioButtonGroup1",
+            "Preset": "alternate_theme\\presets\\radiobutton\\radio\\medium_dark_rounded.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "airCompInfo",
+            "X": 807,
+            "Y": 315,
+            "Width": 241,
+            "Height": 36,
+            "TextId": "__SingleUse_D834",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "hysterisisToggle",
+            "X": 53,
+            "Y": 324,
+            "Width": 112,
+            "Height": 52,
+            "Pressed": "hysterisisOn.png",
+            "Released": "hysterisisOff.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "dcdcInfo",
+            "X": 807,
+            "Y": 660,
+            "Width": 175,
+            "Height": 36,
+            "TextId": "__SingleUse_TH7P",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "dcdcCurrent",
+            "X": 807,
+            "Y": 703,
+            "Width": 371,
+            "Height": 27,
+            "TextId": "__SingleUse_S7AL",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "dcdcVoltage",
+            "X": 807,
+            "Y": 742,
+            "Width": 371,
+            "Height": 28,
+            "TextId": "__SingleUse_NWZ6",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "SteeringToggle",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "steeringToggle"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "steeringToggleCallback"
+            }
+          },
+          {
+            "InteractionName": "airCompToggleStatus",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "airCompToggle"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "airCompToggleCallback"
+            }
+          },
+          {
+            "InteractionName": "HeaterToggle",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "heaterToggle"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "heaterToggleCallback"
+            }
+          },
+          {
+            "InteractionName": "DcdcToggle",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "dcdcToggle"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "dcdcToggleCallback"
+            }
+          },
+          {
+            "InteractionName": "AuxToggle",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "auxToggle"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "auxToggleCallback"
+            }
+          },
+          {
+            "InteractionName": "HysterisisIncrease",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "increaseHysterisis"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "increaseHysterisisPressed"
+            }
+          },
+          {
+            "InteractionName": "HysterisisDecrease",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "decreaseHysterisis"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "decreaseHysterisisPressed"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "SwipeHMI",
+    "Resolution": {
+      "Width": 1280,
+      "Height": 800
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "Screen1",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "24": "LCD24bpp",
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 1280,
+        "Height": 800
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "PostGenerateTargetCommandOverride": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../../gcc/Makefile clean && make -f ../../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../../gcc/Makefile flash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32H7",
+    "SubFamily": "STM32H747/757",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m7",
+    "ProjectFile": "../../Riverdi_121STM32H7_1_6.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "Video"
+    ]
+  },
+  "Version": "4.26.0",
+  "CreatedBy": "4.26.0"
+}

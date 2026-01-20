@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.26.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_NWZ6" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">LV VOLTAGE:&lt;value&gt; V</Translation>
+      </Text>
+      <Text Id="__SingleUse_S7AL" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">LV CURRENT: &lt;value&gt; A</Translation>
+      </Text>
+      <Text Id="__SingleUse_TH7P" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">DCDC INFO</Translation>
+      </Text>
+      <Text Id="__SingleUse_AAN2" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">REAR BRAKE PRESSURE: &lt;value&gt; bar</Translation>
+      </Text>
+      <Text Id="__SingleUse_SIFT" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">TRACTION VOLTAGE: &lt;value&gt; V</Translation>
+      </Text>
+      <Text Id="__SingleUse_4I75" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">POWER: &lt;value&gt; W</Translation>
+      </Text>
+      <Text Id="__SingleUse_D834" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">AIR COMP INFO</Translation>
+      </Text>
+      <Text Id="__SingleUse_GZWT" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">HYSTERESIS</Translation>
+      </Text>
+      <Text Id="__SingleUse_1SSZ" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">HVH ACTUAL CURRENT: &lt;value&gt; A</Translation>
+      </Text>
+      <Text Id="__SingleUse_C93N" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">HVH COOLANT TEMP: &lt;value&gt; °C</Translation>
+      </Text>
+      <Text Id="__SingleUse_FV69" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">HVH STATUS: &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_QN0H" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">HVH INFO</Translation>
+      </Text>
+      <Text Id="__SingleUse_DS8D" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">LOW-SIDE PRESSURE: &lt;value&gt; bars</Translation>
+      </Text>
+      <Text Id="__SingleUse_FOTP" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">HIGH-SIDE PRESSURE:&lt;value&gt; bars</Translation>
+      </Text>
+      <Text Id="flowRate" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">FLOWRATE: &lt;value&gt; rpm</Translation>
+      </Text>
+      <Text Id="__SingleUse_3FJH" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">STEERING STATUS INFO</Translation>
+      </Text>
+      <Text Id="__SingleUse_ALPD" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">DCDC</Translation>
+      </Text>
+      <Text Id="__SingleUse_LUJ8" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">TARGET COOLANT: &lt;value&gt;°C</Translation>
+      </Text>
+      <Text Id="__SingleUse_DRFQ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">HEATER</Translation>
+      </Text>
+      <Text Id="__SingleUse_BABH" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">MAX: &lt;value&gt; bar</Translation>
+      </Text>
+      <Text Id="__SingleUse_AZZC" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">AIR COMP&#10;MASTER</Translation>
+      </Text>
+      <Text Id="__SingleUse_IFAK" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">MIN: &lt;value&gt; bar</Translation>
+      </Text>
+      <Text Id="steeringStat" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">STEERING</Translation>
+      </Text>
+      <Text Id="ssp" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">SETPOINT: &lt;value&gt; rpm</Translation>
+      </Text>
+      <Text Id="MotoRPMId" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Acceleration: &lt;value&gt; rpm/msec</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Large" Font="verdana.ttf" Size="30" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789" WildcardCharacterRanges="0-9" />
+    <Typography Id="Small" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="." WildcardCharacters="0123456789" WildcardCharacterRanges="0-9" />
+  </Typographies>
+</TextDatabase>

@@ -1,0 +1,4 @@
+CM7/Core/Src/freertos.c:194:6:StartDefaultTask	8	static
+CM7/Core/Src/freertos.c:111:6:vApplicationIdleHook	0	static
+CM7/Core/Src/freertos.c:126:6:vApplicationStackOverflowHook	0	static
+CM7/Core/Src/freertos.c:139:6:MX_FREERTOS_Init	8	static
